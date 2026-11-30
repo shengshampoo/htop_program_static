@@ -17,7 +17,7 @@ make install
 
 # htop
 cd $WORKSPACE
-aa=3.4.1
+aa=3.5.3
 curl -sL https://github.com/htop-dev/htop/releases/download/$aa/htop-$aa.tar.xz | tar x --xz
 cd htop-$aa
 LDFLAGS="-static --static -no-pie -s -lunwind" ./configure --prefix=/usr/local/htopmm --enable-unicode --enable-static --enable-capabilities --enable-vserver --enable-openvz --enable-sensors --enable-hwloc 
